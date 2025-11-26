@@ -1,9 +1,7 @@
 /* Import Tailwind's base styles */
-/* @tailwind base;
+@tailwind base;
 @tailwind components;
-@tailwind utilities; */
-
-@import "tailwindcss";
+@tailwind utilities;
 
 /* Custom Animations */
 @layer components {
