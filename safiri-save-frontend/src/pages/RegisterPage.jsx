@@ -10,7 +10,7 @@ export default function RegisterPage() {
   const [password, setPassword] = useState('');
   const [error, setError] = useState(null);
   const [isLoading, setIsLoading] = useState(false);
-  const { signupUser } = useAuth();
+  const { signup } = useAuth();
   const navigate = useNavigate();
 
   const handleSubmit = async (e) => {
@@ -18,7 +18,7 @@ export default function RegisterPage() {
     setIsLoading(true);
     setError(null);
     try {
-      await signupUser(name, email, password);
+      await signup(name, email, password);
       navigate('/dashboard');
     } catch (err) {
       setError(err.message);
